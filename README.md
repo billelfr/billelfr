@@ -1,56 +1,51 @@
-<div align="center">
+&#x20;\<div align="center">
+&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/octo.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/octo.gif?raw=true)" alt="GitHub mascot" width="150" height="150" />
+\</div>
 
-# 👋 Hey, I'm **Billel Messiouri**
+# Welcome To My GitHub Profile !
 
-### ⚡ Full-Stack & AI Developer · Team Lead
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Engineering+Agentic+AI+Systems;RAG+%7C+Multi-Agent+%7C+Tool+Calling;React+%7C+Next.js+%7C+Node.js+%7C+Python;Turning+Ideas+Into+Production+%F0%9F%9A%80" />
+\<div align="center">   \<img src="[https://github.com/raghavk16/raghavk16/blob/master/screen.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/screen.gif?raw=true)" alt="Typing animation" /> \</div>
 
-<br/>
+\<br/>
 
-<img src="https://img.shields.io/badge/🚀_Building-Production_Systems-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🤖_Agentic_AI-Active-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/📍_Algeria-111827?style=for-the-badge" />
+- 🙌 I'm currently focused on: **Full Stack Development | Agentic AI | Cloud & DevOps**
 
-</div>
+\<br/>\<br/>
 
-### 💻 About Me
+\<div align="center">
+&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/coderman.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/coderman.gif?raw=true)" alt="Programmer animation" width="400" height="250" />
+\</div>
 
-I’m a **Full-Stack & AI Developer** building production web applications and intelligent systems.  
-Currently, I’m a **Full Stack & AI Developer — Team Lead at Temacina**, working on **Agentic AI, RAG workflows, and scalable B2B marketplace architecture**.
+\<br/>
 
+- 🔭 I'm currently working on: **React | Next.js | TypeScript | Node.js | Python | Agentic AI**
 
----
+- 🌱 I'm currently learning: **AWS | Docker | Terraform | CI/CD | Cloud Architecture**
 
-### 🛠️ Tech Stack
+\<div align="center">
+&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/giphy.webp?raw=true](https://github.com/raghavk16/raghavk16/blob/master/giphy.webp?raw=true)" alt="Eat sleep code animation" width="250" height="250" />
+\</div>
 
-* **Frontend:** React, Next.js, TypeScript, JavaScript
-* **Backend:** Node.js, Express.js, NestJS, Python, .NET, REST APIs, Prisma, Supabase
-* **Databases & Storage:** PostgreSQL, MongoDB, MySQL, Redis, Milvus, MinIO, AWS S3, Cloudflare R2
-* **AI & LLMs:** Agentic AI, Multi-Agent Systems, RAG, Tool Calling, Vector Search, Gemini, OpenRouter, Groq
-* **DevOps & Cloud:** Docker, Docker Compose, Jenkins, Groovy, CI/CD, Cron Jobs, Linux, Git, GitHub Actions, AWS, Vercel, Render
-* **Testing & Tools:** Jest, Supertest, Cloudinary, Telegram Bot API, Twilio WhatsApp
+- 👯 I'm looking to collaborate on: **AI applications, open-source projects, backend systems, and cloud engineering**
 
----
+- 💬 Ask me about: **Full Stack Development | RAG | LLMs | AI Agents | AWS**
 
-### 🚀 Featured Projects
+- 🤓 Active on: **[GitHub](https://github.com/billelfr) | [LinkedIn](https://www.linkedin.com/in/billel-messiouri/)**
 
-* **[Temacina Agentic AI Platform](https://temacina.com):** Architected and led the development of multi-agent workflows, tool-calling frameworks, semantic vector search, and multilingual conversational AI handling support, buyer/seller, and legal knowledge.
-* **Outillage Store:** A production-grade e-commerce platform built using Next.js, TypeScript, Express.js, MongoDB, and Prisma, featuring automated Telegram update notifications.
-* **AskMyPDF AI Assistant:** An AI-powered document assistant utilizing a complete RAG pipeline, document embeddings, and vector retrieval deployed with Vercel and AWS S3/Cloudflare R2.
+- 📫 How to reach me:
 
----
+  - [**Connect via LinkedIn**](https://www.linkedin.com/in/billel-messiouri/)
+  - [**Visit my GitHub**](https://github.com/billelfr)
 
-### 📊 GitHub Stats
+\<div align="center">
+&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/connected.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/connected.gif?raw=true)" alt="Developer animation" width="350" height="200" />
+\</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=billelfr&show_icons=true&theme=radical" alt="Billel's GitHub Stats" />
-</p>
-
----
-
-### 📫 Connect With Me
-
-* **Email:** [bilelmessiouri38@gmail.com](mailto:bilelmessiouri38@gmail.com)
-* **LinkedIn:** [linkedin.com/in/billel-messiouri](https://www.linkedin.com/in/billel-messiouri)
-* **GitHub:** [github.com/billelfr](https://github.com/billelfr)
+- ⚡ Fun Facts:
+  - Besides programming, I'm an **AI and cloud enthusiast** who enjoys turning ideas into working applications.
+  - I'm the IT Lead at the **AWS Student Builder Group at USTHB**.
+  - I also enjoy photography.
+  - You know you're a programmer when you spend hours finding a bug, only to fix it with one line of code.
+  - If you're still reading, why not connect? Let's build something cool together! 🚀
