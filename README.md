@@ -1,36 +1,44 @@
-&#x20;\<div align="center">
-&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/octo.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/octo.gif?raw=true)" alt="GitHub mascot" width="150" height="150" />
-\</div>
+<div align="center">
+  <img src="./images/mascot.jpg" alt="Cute coding robot mascot sticker" width="160" />
+</div>
 
 # Welcome To My GitHub Profile !
 
-\<br/>
+<br/>
 
-\<div align="center">   \<img src="[https://github.com/raghavk16/raghavk16/blob/master/screen.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/screen.gif?raw=true)" alt="Typing animation" /> \</div>
+<div align="center">
+  <img src="./images/typing.gif" alt="Hey there, I'm Billel! Full Stack | Agentic AI | Cloud" width="540" />
+</div>
 
-\<br/>
+<br/>
 
-- 🙌 I'm currently focused on: **Full Stack Development | Agentic AI | Cloud & DevOps**
+- 🙌 I'm **Billel Messiouri**, a **Full Stack Developer** focused on **Agentic AI, Cloud, and DevOps**.
 
-\<br/>\<br/>
+<br/><br/>
 
-\<div align="center">
-&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/coderman.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/coderman.gif?raw=true)" alt="Programmer animation" width="400" height="250" />
-\</div>
+<div align="center">
+  <img src="./images/coder.jpg" alt="Developer coding at a retro computer with cloud and AI sparkles" width="420" />
+</div>
 
-\<br/>
+<br/>
 
-- 🔭 I'm currently working on: **React | Next.js | TypeScript | Node.js | Python | Agentic AI**
+- 🔭 I'm currently working on: **Full Stack development and Agentic AI systems at Temacina**
 
-- 🌱 I'm currently learning: **AWS | Docker | Terraform | CI/CD | Cloud Architecture**
+- 🛠️ Projects I've been building: **[AskMyPDF](https://github.com/billelfr/AskMyPDF) | Temacina Agentic AI | APIForge**
 
-\<div align="center">
-&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/giphy.webp?raw=true](https://github.com/raghavk16/raghavk16/blob/master/giphy.webp?raw=true)" alt="Eat sleep code animation" width="250" height="250" />
-\</div>
+- 💻 Technologies I use: **TypeScript | JavaScript | React | Next.js | Node.js | Express | Python | Django | PostgreSQL | MySQL | MongoDB | Redis | Prisma | AWS | Docker | Terraform | Ansible | Jenkins | Linux | GitHub Actions**
 
-- 👯 I'm looking to collaborate on: **AI applications, open-source projects, backend systems, and cloud engineering**
+<br/>
 
-- 💬 Ask me about: **Full Stack Development | RAG | LLMs | AI Agents | AWS**
+<div align="center">
+  <img src="./images/eat-sleep-code.jpg" alt="Eat Sleep Code Repeat sticker badge" width="230" />
+</div>
+
+<br/>
+
+- 👯 I'm looking to collaborate on: **Open-source, AI, backend, and cloud projects**
+
+- 💬 Ask me about: **AI agents | RAG | LLM applications | Cloud engineering | Full Stack**
 
 - 🤓 Active on: **[GitHub](https://github.com/billelfr) | [LinkedIn](https://www.linkedin.com/in/billel-messiouri/)**
 
@@ -39,13 +47,17 @@
   - [**Connect via LinkedIn**](https://www.linkedin.com/in/billel-messiouri/)
   - [**Visit my GitHub**](https://github.com/billelfr)
 
-\<div align="center">
-&#x20; \<img src="[https://github.com/raghavk16/raghavk16/blob/master/connected.gif?raw=true](https://github.com/raghavk16/raghavk16/blob/master/connected.gif?raw=true)" alt="Developer animation" width="350" height="200" />
-\</div>
+<br/>
+
+<div align="center">
+  <img src="./images/connected.jpg" alt="Laptop and phone connected by a cloud and paper plane" width="320" />
+</div>
+
+<br/>
 
 - ⚡ Fun Facts:
-  - Besides programming, I'm an **AI and cloud enthusiast** who enjoys turning ideas into working applications.
-  - I'm the IT Lead at the **AWS Student Builder Group at USTHB**.
-  - I also enjoy photography.
-  - You know you're a programmer when you spend hours finding a bug, only to fix it with one line of code.
-  - If you're still reading, why not connect? Let's build something cool together! 🚀
+
+  - *I'm the IT Lead at the **AWS Student Builder Group at USTHB**.*
+  - *Besides coding, I enjoy **AI agents, RAG, LLM applications, cloud engineering, and photography**.*
+  - *You know you're a programmer when you spend hours finding a bug, only to fix it with one line of code.*
+  - *If you're still reading, why not connect? Let's build something cool together!*
