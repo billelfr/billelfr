@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./images/mascot.jpg" alt="Cute coding robot mascot sticker" width="160" />
+  <img src="./images/octo.gif" alt="GitHub mascot" width="150" />
 </div>
 
 # Welcome To My GitHub Profile !
@@ -17,7 +17,7 @@
 <br/><br/>
 
 <div align="center">
-  <img src="./images/coder.jpg" alt="Developer coding at a retro computer with cloud and AI sparkles" width="420" />
+  <img src="./images/coderman.gif" alt="Programmer animation" width="400" />
 </div>
 
 <br/>
@@ -31,7 +31,7 @@
 <br/>
 
 <div align="center">
-  <img src="./images/eat-sleep-code.jpg" alt="Eat Sleep Code Repeat sticker badge" width="230" />
+  <img src="./images/giphy.webp" alt="Eat sleep code animation" width="250" />
 </div>
 
 <br/>
@@ -50,7 +50,7 @@
 <br/>
 
 <div align="center">
-  <img src="./images/connected.jpg" alt="Laptop and phone connected by a cloud and paper plane" width="320" />
+  <img src="./images/connected.gif" alt="Connected devices animation" width="350" />
 </div>
 
 <br/>
