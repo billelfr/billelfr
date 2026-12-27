@@ -22,9 +22,6 @@
 
 <br/>
 
-- 🔭 I'm currently working on: **Full Stack development and Agentic AI systems at Temacina**
-
-- 🛠️ Projects I've been building: **[AskMyPDF](https://github.com/billelfr/AskMyPDF) | Temacina Agentic AI | APIForge**
 
 - 💻 Technologies I use: **TypeScript | JavaScript | React | Next.js | Node.js | Express | Python | Django | PostgreSQL | MySQL | MongoDB | Redis | Prisma | AWS | Docker | Terraform | Ansible | Jenkins | Linux | GitHub Actions**
 
@@ -54,10 +51,3 @@
 </div>
 
 <br/>
-
-- ⚡ Fun Facts:
-
-  - *I'm the IT Lead at the **AWS Student Builder Group at USTHB**.*
-  - *Besides coding, I enjoy **AI agents, RAG, LLM applications, cloud engineering, and photography**.*
-  - *You know you're a programmer when you spend hours finding a bug, only to fix it with one line of code.*
-  - *If you're still reading, why not connect? Let's build something cool together!*
